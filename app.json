@@ -4,27 +4,14 @@
     "slug": "pomodoro-ui",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
-    "splash": {
-      "image": "./assets/splash.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#5B9BD5"
-    },
     "assetBundlePatterns": ["**/*"],
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.pomodoro.ui"
     },
     "android": {
-      "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#5B9BD5"
-      },
       "package": "com.pomodoro.ui"
-    },
-    "web": {
-      "favicon": "./assets/favicon.png"
     }
   }
 }
